@@ -24,6 +24,40 @@ export enum ButtonTypes {
 
 export const works: WorksType = [
   {
+    name: "RevenueBee.ai",
+    description:
+      "AI-native CRM with AI revenue agents that sell, follow up, answer calls and recover failed payments across phone, email, website chat and WhatsApp.",
+    image: "/images/works/revenuebee/dashboard.webp",
+    bgColor: "#fbf7ee",
+    accentColorTW: "yellow",
+    categories: [
+      "React",
+      "Vite",
+      "Hono",
+      "tRPC",
+      "PostgreSQL",
+      "Drizzle",
+      "Inngest",
+      "Cloudflare Workers",
+      "Twilio",
+      "Stripe",
+      "AI Agents",
+    ],
+    isLatest: true,
+    links: [
+      {
+        title: "Meet the Agents",
+        buttonType: ButtonTypes.PRIMARY,
+        url: "https://revenuebee.ai?utm_source=portfolio_tuhin&utm_medium=portfolio_tuhin&utm_campaign=portfolio_tuhin",
+      },
+      {
+        title: "About RevenueBee",
+        buttonType: ButtonTypes.SECONDARY,
+        url: "/works/revenuebee",
+      },
+    ],
+  },
+  {
     name: "Bookeeping.ai",
     description:
       "Automate 95% of Bookkeeping using AI Powered Accounting Assistant.",
